@@ -12,6 +12,7 @@ class Solution {
             if(c%2!=0){
                 ans.add(bulbs.get(i));
                 bulbs.set(i,0);
+              
             }
         }
         Collections.sort(ans);
